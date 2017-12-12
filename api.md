@@ -4,8 +4,8 @@ This handles all actual http connections (get, post, put, patch)
 
 Note that access tokens are handled by the http interceptor in root
 
-### <resource>.service
-Extends the rest.service with custom options for resource
+### resource.service
+Extends rest.service with custom options for resource
 
 ### Usage in components
 Use the resource service(s) you need. To fill in the request object `options: OptionsInterface` use something like:
@@ -26,5 +26,6 @@ export interface QueryInterface {
   page?: number; //number
   sort?: any; //string or array? [{key: 1}] or ["-key", "key2", ...]
   aggregate?: any; //string
+  projection?: any; 
 }
 ```
