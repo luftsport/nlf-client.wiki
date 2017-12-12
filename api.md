@@ -29,3 +29,15 @@ export interface QueryInterface {
   projection?: any; 
 }
 ```
+
+Then call the resource.service:
+```
+this.resourceService.getListFromResource(options).subscribe(
+      data => {
+        this.data = data._items; //Eve holds data in the _items property of the response
+      },
+      err => console.error(err),
+      () => console.log("Done")
+      );
+    }
+```
