@@ -4,7 +4,7 @@
 
 * [REST Api](api) defined in api/
 * [Applikations](app) are prefixed "app-*"
-* [Serices](services) in services/
+* [Services](services) in services/
 * [Authentication](auth) in services/auth
 
 
