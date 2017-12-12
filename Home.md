@@ -1,6 +1,6 @@
 ## Welcome to the nlf-client wiki!
 
-### Structure of nlf-client.
+### Structure of nlf-client:
 
 * [REST Api](api) defined in api/
 * [Applikations](app) are prefixed "app-*"
