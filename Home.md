@@ -13,7 +13,7 @@
 The structure is as in a collection of applications with shared resources.
 
 * All logical application containers are all prefixed `app-` and placed in root
-* The main files of the respective applications are also prefixed `app-` in the applictions root
+* The main files of the respective applications are also prefixed `app-` in the applictions respective root
 * Further logical subapplications are not prefixed
 * Shared resources are not prefixed
 
@@ -35,13 +35,10 @@ app/
 `app-user/user-settings/` is the logical container for the users' settings with the component having the selector `app-user-settings` and classname `AppUserSettingsComponent`
 
 
-`resolve/` is the logical container for all resolvers. All resolvers' selectors are prefixed `app-resolve-` and classnames `appResolve`
+`resolve/` is the logical container for all resolvers. All resolver selectors are prefixed `app-resolve-` and classnames `AppResolve`
 
 ### Selectors and classnames
 
 * All selectors shall be prefixed `app-` regardsless of the file being prefixed or not
-* All classnames shall be prefixed `app` following the structure of the selectors
+* All classnames shall be prefixed `App` following the structure of the selectors from - to camelcase
 
-Structured as per application/collection of components.
-Common and shared resources are in root folder by category (services...).
-Components can and will be share across applications
