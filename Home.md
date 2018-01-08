@@ -3,7 +3,7 @@
 ### Structure of nlf-client:
 
 * [REST Api](api) defined in api/
-* [Applikations](app) are prefixed "app-*"
+* [Applications](app) are prefixed "app-*"
 * [Services](services) in services/
 * [Authentication](auth) in services/auth
 
