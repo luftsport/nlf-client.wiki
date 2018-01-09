@@ -35,10 +35,11 @@ app/
 `app-user/user-settings/` is the logical container for the users' settings with the component having the selector `app-user-settings` and classname `AppUserSettingsComponent`
 
 
-`resolve/` is the logical container for all resolvers. All resolver selectors are prefixed `app-resolve-` and classnames `AppResolve`
+`resolve/` is the logical container for all resolvers. All resolver selectors are prefixed `nlf-resolve-` and classnames `NlfResolve`
 
 ### Selectors and classnames
 
-* All selectors shall be prefixed `app-` regardsless of the file being prefixed or not
-* All classnames shall be prefixed `App` following the structure of the selectors from - to camelcase
+* All selectors shall be prefixed `nlf-` regardsless of the file being prefixed or not
+* Selectors naturally exposing the organization structure should be prefixed accordingly eg `nlf-fallskjerm-`
+* All classnames shall be prefixed `Nlf` following the structure of the selectors from - to camelcase
 
