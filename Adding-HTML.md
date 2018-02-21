@@ -6,6 +6,7 @@ DomSanitizer:
 import { DomSanitizer } from '@angular/platform-browser';
 export class { 
    image: string;
+   html = '<p>test</p>';
    constructor(public domSanitizer: DomSanitizer) { }
    
    public setImage() {
@@ -15,8 +16,9 @@ export class {
         ....
 }
 
-// html:
+// template:
 <img [src]="domSanitizer.bypassSecurityTrustUrl(image)">
+<span [innerHTML]="domSanitizer.bypassSecurityTrustHtml(html)"></span>
 ```
 
 Safe pipe:
