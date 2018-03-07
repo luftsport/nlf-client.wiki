@@ -4,7 +4,7 @@
 
 This is the base class of the api and handles all actual xhr connections (GET, POST, PUT, PATCH)
 
-The base class sets the baseUrl for the api. 
+The base class sets the baseUrl (absolute url) for the api. 
 
 Convenient wrappers
 ```
@@ -49,13 +49,14 @@ Now you can use the `options` parameter to build custom wrappers for respective 
 
 Note that:
 * access tokens are handled by the http interceptor in root
-* default headers are imposed for Content-type and Accept
+* default headers are imposed for Content-Type and Accept
+* only resource wrappers should access the base class (not directly from components or other)
 
 ### <resource>.service.ts
 
 Extends rest.service as a thin layer with custom options for respective resource.
 
-Each resource needs the `relativeUrl` constant property set.
+Each resource needs the `relativeUrl` (relative url including post and trailing /) constant property set.
 
 At the simplest just a wrapper:
 ```
