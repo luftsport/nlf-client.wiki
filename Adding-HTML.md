@@ -1,6 +1,6 @@
 Adding HTML requires `DomSanitizer` or using the `safe` pipe.
 
-DomSanitizer:
+## DomSanitizer:
 ```
 // TS
 import { DomSanitizer } from '@angular/platform-browser';
@@ -21,7 +21,13 @@ export class {
 <span [innerHTML]="domSanitizer.bypassSecurityTrustHtml(html)"></span>
 ```
 
-Safe pipe:
+## Safe pipe:
+
 ```
- <p [innerHTML]="htmltext | newlines | safe: 'html'"></p>
+import { SafePipe } from './../../pipes/safe.pipe';
+```
+
+Then use in templates as:
+```
+ <p [innerHTML]="htmltext | safe: 'html'"></p>
 ```
