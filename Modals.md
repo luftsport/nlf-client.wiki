@@ -16,11 +16,13 @@ export SomeClass {
                  }
               });
     }
+}
 ```
+By subscribing to `NavigationStart` the modal is automatically closed on route change.
 
 ## Add method to open modal
 ```
-open(template) {
+openModal(template) {
     (do what is needed) {
         this.modalRef = this.modalService.open(template, { size: 'lg' });
     }
@@ -30,11 +32,11 @@ Data resolving should be done in the `open` method.
 
 ## Template example
 ```
-<span class="pointer text-info" (click)="open(myModal)">
+<span class="pointer text-info" (click)="openModal(myModalTemplate)">
     Open modal
 </span>
 
-<ng-template #logModal>
+<ng-template #myModalTemplate>
   
     <div class="modal-header">
       <h4 class="modal-title pull-left">
