@@ -1,0 +1,56 @@
+## Example component
+```
+import { Router, NavigationStart } from '@angular/router';
+import { NgbModal } from '@ng-bootstrap/ng-bootstrap';
+
+@Component({})
+export SomeClass {
+
+    constructor(private modalService: NgbModal,
+                private router: Router) {
+        router.events
+              .filter(event => event instanceof NavigationStart)
+              .subscribe((event: NavigationStart) => {
+                 if (!!this.modalService.hasOpenModals()) {
+                      this.modalService.dismissAll();
+                 }
+              });
+    }
+```
+
+## Add method to open modal
+```
+open(template) {
+    (do what is needed) {
+        this.modalRef = this.modalService.open(template, { size: 'lg' });
+    }
+}
+```
+Data resolving should be done in the `open` method.
+
+## Template example
+```
+<span class="pointer text-info" (click)="open(myModal)">
+    Open modal
+</span>
+
+<ng-template #logModal>
+  
+    <div class="modal-header">
+      <h4 class="modal-title pull-left">
+        Modal Title
+      </h4>
+      <button type="button" class="close pull-right" aria-label="Close" (click)="modalRef.dismiss()">
+        <span aria-hidden="true">&times;</span>
+      </button>
+    </div>
+
+    <div class="modal-body">
+        Modal body
+    </div>
+
+    <div class="modal-footer">
+      Modal footer
+    </div>
+</ng-template>
+```
