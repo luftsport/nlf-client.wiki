@@ -5,7 +5,7 @@ import { NgbModal } from '@ng-bootstrap/ng-bootstrap';
 
 @Component({})
 export SomeClass {
-
+    modalRef;
     constructor(private modalService: NgbModal,
                 private router: Router) {
         router.events
