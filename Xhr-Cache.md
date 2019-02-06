@@ -3,6 +3,8 @@ Configure (optional) `options` then wrap the `GET` in `apiCache.get`
 ```
 import { ApiCacheService } from 'app/api/api-cache.service';
 
+constructor(private service: Service,
+            private apiCache: ApiCacheService) { }
 ...
 
 const options: ApiOptionsInterface = {
@@ -11,7 +13,7 @@ const options: ApiOptionsInterface = {
 
 this.apiCache.get(
              ['unique-key', this.id, options.query],
-             this.Service.getSomething(this.id, options)
+             this.service.getSomething(this.id, options)
              ).subscribe(
                 data => {}
                 err => {},
