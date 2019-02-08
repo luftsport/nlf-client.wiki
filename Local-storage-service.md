@@ -26,6 +26,14 @@ this.storage.getItem('auth-id').subscribe(person_id => {
 });
 ```
 
+## Async
+```
+this.activity = this.storage.getItem<number>('default-activity');
+and
+{{ activity | async }}
+```
+
+
 ## Deprecated
 ```
 import { NlfLocalStorageService } from 'app/services/storage/local-storage.service';
