@@ -16,7 +16,15 @@ this.storage.getItem<String>('auth-id').subscribe(id => {
 // Clear
 this.storage.clear().subscribe(() => {}));
 ```
- 
+
+## Example
+```
+this.storage.getItem('auth-id').subscribe(person_id => {
+      this.membership.getUser(this.id).subscribe(
+          data => {...}
+      );
+});
+```
 
 ## Deprecated
 ```
