@@ -56,3 +56,29 @@ Data resolving should be done in the `open` method.
     </div>
 </ng-template>
 ```
+
+## Modal as component
+
+```
+
+
+Component as modal
+```
+import { NgbActiveModal } from '@ng-bootstrap/ng-bootstrap';
+
+constructor(public activeModal: NgbActiveModal) { }
+```
+import { NgbModal } from '@ng-bootstrap/ng-bootstrap';
+modalRef;
+constructor(private modalService: NgbModal) { }
+
+openModal() {
+    this.modalRef = this.modalService.open(NlfComponentOfChoosing, { size: 'lg' });
+  }
+
+In template
+```
+<div class="modal-footer">
+  <button class="btn btn-outline-dark" (click)="activeModal.close()">Ferdig</button>
+</div>
+```
