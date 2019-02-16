@@ -59,14 +59,7 @@ Data resolving should be done in the `open` method.
 
 ## Modal as component
 
-```
-
-
-Component as modal
-```
-import { NgbActiveModal } from '@ng-bootstrap/ng-bootstrap';
-
-constructor(public activeModal: NgbActiveModal) { }
+Parent component
 ```
 import { NgbModal } from '@ng-bootstrap/ng-bootstrap';
 modalRef;
@@ -75,6 +68,13 @@ constructor(private modalService: NgbModal) { }
 openModal() {
     this.modalRef = this.modalService.open(NlfComponentOfChoosing, { size: 'lg' });
   }
+```
+
+Modal content component
+```
+import { NgbActiveModal } from '@ng-bootstrap/ng-bootstrap';
+
+constructor(public activeModal: NgbActiveModal) { }
 ```
 
 In template
