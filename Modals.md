@@ -75,6 +75,7 @@ constructor(private modalService: NgbModal) { }
 openModal() {
     this.modalRef = this.modalService.open(NlfComponentOfChoosing, { size: 'lg' });
   }
+```
 
 In template
 ```
