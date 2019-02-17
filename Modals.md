@@ -83,3 +83,14 @@ In template
   <button class="btn btn-outline-dark" (click)="activeModal.close()">Ferdig</button>
 </div>
 ```
+
+Using a component as modal content you can resolve the `modalRef.result` promise which will resolve on `.close()` and be rejected on `.dismissed()` and handle accordingly from the component opening the modal.
+```
+this.modalRef.result.then(
+      closed => {
+        this.doSomething();
+      },
+      err => console.log(err),
+      () => {}
+    );
+```
