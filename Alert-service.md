@@ -14,3 +14,10 @@ private someMethod() {
     }
 }
 ```
+
+All bootstrap alerts are available: `success`, `info`, `primary`, `secondary`, `light`, `dark`, `warning` and `error` as alias for `danger`.
+
+All methods accept the following parameters:
+```
+message: string, keepAfterNavigationChange = false, dismissible = true, timeout = 0
+```
