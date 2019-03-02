@@ -27,7 +27,7 @@ export interface AuthDataSubjectInterface {
 import { NlfUserSubjectService } from 'app/user/user-subject.service';
 
 constructor(private userSubject: NlfUserSubjectService) {
-    this.userSubject.observable.subscribe(userData => this.userData = userData);
+    this.userSubject.observable.subscribe(data => this.userData = data);
 }
 ```
 
