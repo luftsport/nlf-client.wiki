@@ -1,15 +1,25 @@
 ## Usage
 
-### Auth subjects
+### Auth and auth data subjects
 ```
 import { NlfAuthSubjectService } from 'app/services/auth/auth-subject.service';
-
 
 constructor(public authSubject: NlfAuthSubjectService) {}
 
 this.authObservable = this.authSubject.observableAuth;
-this.tokenObservable = this.authSubject.observableToken;
+this.authDataObservable = this.authSubject.observableAuthData;
 
+```
+
+`authObservable` returns a boolean.
+
+`authDataObservable` returns an instance of `AuthDataSubjectInterface`:
+```
+export interface AuthDataSubjectInterface {
+    token: string;
+    person_id: number;
+    valid: Date;
+}
 ```
 
 ### User data subject
