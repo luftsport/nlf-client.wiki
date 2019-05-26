@@ -6,7 +6,7 @@ The `confirmService` is easy to add to existing logic and returns a promise.
 
 ## Import and instantiate
 
-`import { ConfirmService } from '../<path>/services/confirm/confirm.service';`
+`import { ConfirmService } from 'app/services/confirm/confirm.service';`
 
 ` constructor(private confirmService: ConfirmService) {}`
 
