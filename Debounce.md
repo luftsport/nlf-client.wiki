@@ -1,6 +1,6 @@
-** Import 
+## Import 
 `import { debounce } from 'ts-debounce';`
 
-** Class member
+## Class member
 `debouncedUpdate = debounce(this.somefunction, 1000);`
 
