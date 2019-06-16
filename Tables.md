@@ -1,6 +1,6 @@
-** ngx-easy-table
+## ngx-easy-table
 
-* Component
+### Component
 ```
 import { Columns, Config, DefaultConfig, STYLE } from 'ngx-easy-table';
 
@@ -17,7 +17,7 @@ ngOnInit() {
 }
 ```
 
-* Template
+### Template
 ```
 <ngx-table [configuration]="tableConf" [data]="functions" [columns]="columns">
   <ng-template let-row let-index="index">
