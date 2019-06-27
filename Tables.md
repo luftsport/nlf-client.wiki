@@ -29,7 +29,7 @@ ngOnInit() {
 
 ### Template
 ```
-<ngx-table [configuration]="tableConf" [data]="functions" [columns]="columns">
+<ngx-table [id]="the_id" [configuration]="tableConf" [data]="functions" [columns]="columns">
   <ng-template let-row let-index="index">
       <td>
         ...
