@@ -19,6 +19,8 @@
 * <nlf-resolve-observation-tags [tag]="" seperator?="string:/" link?="bool">
 * <nlf-resolve-observation-types [type]="" [activity]="observation._model.type" badge="bool">
 
+## Files
+* <nlf-resolve-file [file_id]=""></nlf-resolve-file>
 
 ## Legacy
 * <nlf-resolve-club [clubid]="" link="bool" long="bool">
