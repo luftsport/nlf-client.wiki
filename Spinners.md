@@ -6,5 +6,5 @@
 
 ## In component
 ```
-<nlf-component-spinner [size]="<default=3>"></nlf-component-spinner>
+<nlf-ui-component-spinner [size]="<default=3>"></nlf-ui-component-spinner>
 ```
