@@ -20,8 +20,15 @@ constructor(private configService: NlfConfigService) {
 }
 ```
 
+## Environment
+```
+import { environment } from 'environments/environment';
+...
+// Make public
+public ENV = environment;
+```
 
-### Imports (legacy)
+### Legacy
 ```
 import {Component, ..., Inject } from '@angular/core';
 import { NlfConfig, NLF_CONFIG } from 'app/nlf-config.module';
@@ -32,10 +39,3 @@ import { NlfConfig, NLF_CONFIG } from 'app/nlf-config.module';
 constructor( @Inject(NLF_CONFIG) private config: NlfConfig) {}
 ```
 
-## Environment
-```
-import { environment } from 'environments/environment';
-...
-// Make public
-public ENV = environment;
-```
