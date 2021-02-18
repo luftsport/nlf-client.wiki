@@ -50,6 +50,6 @@ export interface ApiUserSettingsItem extends ApiUserDefaultSettingsItem {
 ORS/OBSREG settings:
 ```
 ors: {
-    seilfly: {99: {}},
+    seilfly: {99: {simple_view: false}},
     fallskjerm: {176: {}},
 },
