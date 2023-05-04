@@ -1,4 +1,4 @@
-# A simple event queue broadcasting via RxJs' `subject`
+This is a simple event queue broadcasting via RxJs' `subject`
 
 The broadcast messages are typed as `AppEventType` (enum) and `AppEvent` is the initializing class.
 
